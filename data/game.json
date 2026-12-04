@@ -1,11 +1,19 @@
 {
   "event": {
-    "from": 96,
-    "kind": "move",
-    "landed": 102,
-    "qubit": 26,
-    "steps": [],
-    "to": 102
+    "from": 102,
+    "kind": "teleport",
+    "landed": 107,
+    "middle": 18,
+    "qubit": 31,
+    "steps": [
+      {
+        "at": 107,
+        "kind": "teleport",
+        "middle": 18,
+        "to": 116
+      }
+    ],
+    "to": 116
   },
   "finished": false,
   "game": 1,
@@ -255,18 +263,25 @@
       "job_id": null,
       "rolled_at": "2026-12-03T09:18:54+00:00",
       "value": 6
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "100",
+      "job_id": null,
+      "rolled_at": "2026-12-04T16:15:55+00:00",
+      "value": 5
     }
   ],
   "pending_job": null,
-  "position": 102,
-  "previous": 96,
+  "position": 116,
+  "previous": 102,
   "roll": {
     "backend": "Qiskit simulator",
-    "bits": "101",
+    "bits": "100",
     "discarded": 0,
     "job_id": null,
-    "rolled_at": "2026-12-03T09:18:54+00:00",
-    "value": 6
+    "rolled_at": "2026-12-04T16:15:55+00:00",
+    "value": 5
   },
-  "turn": 35
+  "turn": 36
 }
