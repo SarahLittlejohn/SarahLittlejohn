@@ -1,15 +1,15 @@
 {
   "event": {
-    "from": 116,
-    "kind": "move",
-    "landed": 122,
-    "qubit": 5,
+    "from": 122,
+    "kind": "finish",
+    "landed": 127,
+    "qubit": 0,
     "steps": [],
-    "to": 122
+    "to": 127
   },
-  "finished": false,
+  "finished": true,
   "game": 1,
-  "games_finished": 0,
+  "games_finished": 1,
   "history": [
     {
       "backend": "ibm_fez",
@@ -269,18 +269,25 @@
       "job_id": null,
       "rolled_at": "2026-12-05T16:29:39+00:00",
       "value": 6
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "100",
+      "job_id": null,
+      "rolled_at": "2026-12-06T16:30:42+00:00",
+      "value": 5
     }
   ],
   "pending_job": null,
-  "position": 122,
-  "previous": 116,
+  "position": 127,
+  "previous": 122,
   "roll": {
     "backend": "Qiskit simulator",
-    "bits": "101",
-    "discarded": 2,
+    "bits": "100",
+    "discarded": 1,
     "job_id": null,
-    "rolled_at": "2026-12-05T16:29:39+00:00",
-    "value": 6
+    "rolled_at": "2026-12-06T16:30:42+00:00",
+    "value": 5
   },
-  "turn": 37
+  "turn": 38
 }
