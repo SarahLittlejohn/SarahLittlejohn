@@ -318,6 +318,13 @@
       "job_id": null,
       "rolled_at": "2026-12-12T00:43:35+00:00",
       "value": 3
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "010",
+      "job_id": null,
+      "rolled_at": "2026-12-12T23:17:34+00:00",
+      "value": 3
     }
   ],
   "pending_job": null,
@@ -328,8 +335,8 @@
     "bits": "010",
     "discarded": 0,
     "job_id": null,
-    "rolled_at": "2026-12-12T00:43:35+00:00",
+    "rolled_at": "2026-12-12T23:17:34+00:00",
     "value": 3
   },
-  "turn": 5
+  "turn": 6
 }
