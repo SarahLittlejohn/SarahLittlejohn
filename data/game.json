@@ -346,6 +346,13 @@
       "job_id": null,
       "rolled_at": "2026-12-16T03:04:07+00:00",
       "value": 2
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "001",
+      "job_id": null,
+      "rolled_at": "2026-12-16T18:13:20+00:00",
+      "value": 2
     }
   ],
   "pending_job": null,
@@ -354,10 +361,10 @@
   "roll": {
     "backend": "Qiskit simulator",
     "bits": "001",
-    "discarded": 1,
+    "discarded": 2,
     "job_id": null,
-    "rolled_at": "2026-12-16T03:04:07+00:00",
+    "rolled_at": "2026-12-16T18:13:20+00:00",
     "value": 2
   },
-  "turn": 9
+  "turn": 10
 }
