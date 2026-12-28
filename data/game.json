@@ -1,26 +1,14 @@
 {
   "event": {
-    "from": 10,
-    "kind": "scary",
-    "landed": 14,
-    "qubit": 154,
+    "from": 17,
+    "kind": "grumpy",
+    "landed": 19,
+    "qubit": 132,
     "steps": [
       {
-        "at": 14,
-        "kind": "scary",
-        "qubit": 154,
-        "to": 11
-      },
-      {
-        "at": 11,
-        "kind": "teleport",
-        "middle": 138,
-        "to": 20
-      },
-      {
-        "at": 20,
-        "kind": "scary",
-        "qubit": 131,
+        "at": 19,
+        "kind": "grumpy",
+        "qubit": 132,
         "to": 17
       }
     ],
@@ -442,18 +430,25 @@
       "job_id": null,
       "rolled_at": "2026-12-27T14:44:15+00:00",
       "value": 4
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "001",
+      "job_id": null,
+      "rolled_at": "2026-12-28T18:02:14+00:00",
+      "value": 2
     }
   ],
   "pending_job": null,
   "position": 17,
-  "previous": 10,
+  "previous": 17,
   "roll": {
     "backend": "Qiskit simulator",
-    "bits": "011",
-    "discarded": 2,
+    "bits": "001",
+    "discarded": 0,
     "job_id": null,
-    "rolled_at": "2026-12-27T14:44:15+00:00",
-    "value": 4
+    "rolled_at": "2026-12-28T18:02:14+00:00",
+    "value": 2
   },
-  "turn": 21
+  "turn": 22
 }
