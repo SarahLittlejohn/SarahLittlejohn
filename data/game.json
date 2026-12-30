@@ -1,24 +1,20 @@
 {
   "event": {
-    "from": 17,
-    "kind": "grumpy",
-    "landed": 18,
-    "qubit": 133,
+    "from": 13,
+    "kind": "broken",
+    "landed": 15,
+    "middle": 139,
+    "qubit": 155,
+    "reason": "coupler",
     "steps": [
       {
-        "at": 18,
-        "kind": "grumpy",
-        "qubit": 133,
-        "to": 16
-      },
-      {
-        "at": 16,
-        "kind": "scary",
-        "qubit": 135,
-        "to": 13
+        "at": 15,
+        "kind": "broken",
+        "middle": 139,
+        "reason": "coupler"
       }
     ],
-    "to": 13
+    "to": 15
   },
   "finished": false,
   "game": 2,
@@ -450,18 +446,25 @@
       "job_id": null,
       "rolled_at": "2026-12-29T15:55:00+00:00",
       "value": 1
+    },
+    {
+      "backend": "Qiskit simulator",
+      "bits": "001",
+      "job_id": null,
+      "rolled_at": "2026-12-30T15:28:52+00:00",
+      "value": 2
     }
   ],
   "pending_job": null,
-  "position": 13,
-  "previous": 17,
+  "position": 15,
+  "previous": 13,
   "roll": {
     "backend": "Qiskit simulator",
-    "bits": "000",
-    "discarded": 2,
+    "bits": "001",
+    "discarded": 0,
     "job_id": null,
-    "rolled_at": "2026-12-29T15:55:00+00:00",
-    "value": 1
+    "rolled_at": "2026-12-30T15:28:52+00:00",
+    "value": 2
   },
-  "turn": 23
+  "turn": 24
 }
